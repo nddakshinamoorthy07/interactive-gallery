@@ -1,0 +1,21 @@
+body{
+font-family:Arial;
+text-align:center;
+}
+
+#image{
+width:600px;
+height:350px;
+margin:20px auto;
+border:2px solid black;
+line-height:350px;
+background-size:cover;
+background-position:center;
+}
+
+.gallery img{
+width:150px;
+margin:10px;
+border:2px solid #333;
+cursor:pointer;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Interactive Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Interactive Photo Gallery</h1>
+
+<div id="image">
+Hover over an image below to display here.
+</div>
+
+<div class="gallery">
+<img src="images/img1.png" alt="Sunset View" onmouseover="upDate(this)" onmouseleave="undo()">
+<img src="images/img2.png" alt="Mountain Landscape" onmouseover="upDate(this)" onmouseleave="undo()">
+<img src="images/img3.png" alt="Ocean Waves" onmouseover="upDate(this)" onmouseleave="undo()">
+<img src="images/img4.png" alt="Forest Path" onmouseover="upDate(this)" onmouseleave="undo()">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
